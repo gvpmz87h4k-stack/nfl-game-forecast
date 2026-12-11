@@ -58285,13 +58285,19 @@
         "spreadOnlyPct": 36.0
       },
       "away": "MIN",
+      "awayScore": 10,
+      "closingHomeMargin": -4.5,
+      "closingHomeWinProbability": 0.3323,
       "first": {
         "at": "2026-09-07T02:58:57.414173Z",
         "homeWinProbability": 0.6395,
         "marketHomeMargin": 4.5,
         "marketHomeWinProbability": 0.6395
       },
-      "frozen": false,
+      "flaggedCovered": true,
+      "frozen": true,
+      "frozenAt": "2026-12-11T07:37:45.053174Z",
+      "graded": true,
       "history": [
         {
           "at": "2026-09-07T02:58:57.414173Z",
@@ -58481,11 +58487,21 @@
         }
       ],
       "home": "NE",
+      "homeScore": 9,
       "homeWinProbability": 0.3472,
+      "homeWon": false,
       "kickoff": "2026-12-11T01:15Z",
       "late": false,
+      "marketBrier": 0.1104,
+      "marketCorrect": true,
       "marketHomeMargin": -4.5,
       "marketHomeWinProbability": 0.3323,
+      "marketLogLoss": 0.4039,
+      "marketPick": "MIN",
+      "modelBrier": 0.1205,
+      "modelCorrect": true,
+      "modelLogLoss": 0.4265,
+      "modelPick": "MIN",
       "odds": {
         "book": "DraftKings",
         "detail": "MIN -4.5",
@@ -58507,28 +58523,31 @@
       "outsidePicks": {},
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": -1.93,
+      "ratingBrier": 0.1978,
+      "ratingCorrect": true,
       "ratingFlagged": true,
       "ratingHomeWinProbability": 0.4447,
       "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "tie": false,
       "travelApplied": null,
       "week": 14
     },
     "401873110": {
       "appVsMarket": {
-        "appPct": 61.4,
-        "gapPoints": -0.0,
+        "appPct": 61.5,
+        "gapPoints": 0.6,
         "leans": "CLE",
-        "marketPct": 61.4,
-        "nudgeGapPoints": 1.9,
+        "marketPct": 60.9,
+        "nudgeGapPoints": 2.1,
         "nudges": [
           {
             "label": "injury clusters",
-            "points": -0.2,
+            "points": -0.1,
             "toward": "ATL"
           },
           {
             "label": "practice and roster status",
-            "points": -0.1,
+            "points": -0.2,
             "toward": "ATL"
           },
           {
@@ -58542,7 +58561,7 @@
             "toward": "CLE"
           }
         ],
-        "priceGapPoints": 2.0,
+        "priceGapPoints": 1.5,
         "spreadOnlyPct": 59.4
       },
       "away": "ATL",
@@ -58727,48 +58746,95 @@
           "homeWinProbability": 0.6135,
           "marketHomeMargin": 3.0,
           "marketHomeWinProbability": 0.6136
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.6149,
+          "marketHomeMargin": 3.0,
+          "marketHomeWinProbability": 0.6092
         }
       ],
       "home": "CLE",
-      "homeWinProbability": 0.6135,
+      "homeWinProbability": 0.6149,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": 3.0,
-      "marketHomeWinProbability": 0.6136,
+      "marketHomeWinProbability": 0.6092,
       "odds": {
         "book": "DraftKings",
         "detail": "CLE -3",
         "moneyline": {
-          "away": "+149",
+          "away": "+146",
           "awayOpen": "-102",
-          "home": "-176",
+          "home": "-173",
           "homeOpen": "-118"
         },
         "openingHomeMargin": 1.5,
         "spreadPrice": {
-          "away": "+101",
+          "away": "-101",
           "awayOpen": "-115",
-          "home": "-121",
+          "home": "-119",
           "homeOpen": "-105"
         },
         "total": 35.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "CLE",
+          "winner": "CLE"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "CLE",
+          "winner": "CLE"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "ATL",
+          "winner": "CLE"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "CLE",
+          "winner": "CLE"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "CLE",
+          "winner": "CLE"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "CLE",
+          "winner": "CLE"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "CLE",
+          "winner": "CLE"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "CLE",
+          "winner": "CLE"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": 3.56,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6015,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873111": {
       "appVsMarket": {
-        "appPct": 5.4,
+        "appPct": 5.7,
         "gapPoints": -5.3,
         "leans": "CHI",
-        "marketPct": 10.7,
-        "nudgeGapPoints": -2.5,
+        "marketPct": 10.9,
+        "nudgeGapPoints": -2.2,
         "nudges": [
           {
             "label": "injury clusters",
@@ -58777,7 +58843,7 @@
           },
           {
             "label": "practice and roster status",
-            "points": -0.5,
+            "points": -0.3,
             "toward": "CHI"
           },
           {
@@ -58791,7 +58857,7 @@
             "toward": "CHI"
           }
         ],
-        "priceGapPoints": 2.8,
+        "priceGapPoints": 3.1,
         "spreadOnlyPct": 7.9
       },
       "away": "CHI",
@@ -58988,21 +59054,27 @@
           "homeWinProbability": 0.0541,
           "marketHomeMargin": -15.5,
           "marketHomeWinProbability": 0.1068
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.0565,
+          "marketHomeMargin": -15.5,
+          "marketHomeWinProbability": 0.1093
         }
       ],
       "home": "MIA",
-      "homeWinProbability": 0.0541,
+      "homeWinProbability": 0.0565,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": -15.5,
-      "marketHomeWinProbability": 0.1068,
+      "marketHomeWinProbability": 0.1093,
       "odds": {
         "book": "DraftKings",
         "detail": "CHI -15.5",
         "moneyline": {
-          "away": "-1320",
+          "away": "-1260",
           "awayOpen": "-245",
-          "home": "+800",
+          "home": "+780",
           "homeOpen": "+200"
         },
         "openingHomeMargin": -5.5,
@@ -59014,23 +59086,69 @@
         },
         "total": 40.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "CHI",
+          "winner": "CHI"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "CHI",
+          "winner": "CHI"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "CHI",
+          "winner": "CHI"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "CHI",
+          "winner": "CHI"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "CHI",
+          "winner": "CHI"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "CHI",
+          "winner": "CHI"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "CHI",
+          "winner": "CHI"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "CHI",
+          "winner": "CHI"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": -14.56,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.1467,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873112": {
       "appVsMarket": {
         "appPct": 42.3,
-        "gapPoints": 0.7,
+        "gapPoints": 0.9,
         "leans": "NYJ",
-        "marketPct": 41.6,
-        "nudgeGapPoints": 1.8,
+        "marketPct": 41.4,
+        "nudgeGapPoints": 1.7,
         "nudges": [
+          {
+            "label": "practice and roster status",
+            "points": -0.1,
+            "toward": "DEN"
+          },
           {
             "label": "line movement",
             "points": 0.3,
@@ -59042,7 +59160,7 @@
             "toward": "NYJ"
           }
         ],
-        "priceGapPoints": 1.0,
+        "priceGapPoints": 0.8,
         "spreadOnlyPct": 40.6
       },
       "away": "DEN",
@@ -59227,57 +59345,99 @@
           "homeWinProbability": 0.4234,
           "marketHomeMargin": -3.0,
           "marketHomeWinProbability": 0.4193
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.4231,
+          "marketHomeMargin": -3.0,
+          "marketHomeWinProbability": 0.4143
         }
       ],
       "home": "NYJ",
-      "homeWinProbability": 0.4234,
+      "homeWinProbability": 0.4231,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": -3.0,
-      "marketHomeWinProbability": 0.416,
+      "marketHomeWinProbability": 0.4143,
       "odds": {
         "book": "DraftKings",
         "detail": "DEN -3",
         "moneyline": {
-          "away": "-155",
+          "away": "-156",
           "awayOpen": "-245",
-          "home": "+131",
+          "home": "+132",
           "homeOpen": "+200"
         },
         "openingHomeMargin": -5.5,
         "spreadPrice": {
-          "away": "-104",
+          "away": "-105",
           "awayOpen": "-110",
-          "home": "-115",
+          "home": "-114",
           "homeOpen": "-110"
         },
         "total": 42.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "DEN",
+          "winner": "DEN"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "DEN",
+          "winner": "DEN"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "DEN",
+          "winner": "DEN"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "DEN",
+          "winner": "DEN"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "NYJ",
+          "winner": "NYJ"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "NYJ",
+          "winner": "DEN"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "NYJ",
+          "winner": "NYJ"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "DEN",
+          "winner": "DEN"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": -2.92,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4166,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873113": {
       "appVsMarket": {
-        "appPct": 40.4,
-        "gapPoints": -1.0,
-        "leans": "HOU",
-        "marketPct": 41.4,
-        "nudgeGapPoints": -0.2,
+        "appPct": 40.7,
+        "gapPoints": -0.6,
+        "leans": "WSH",
+        "marketPct": 41.3,
+        "nudgeGapPoints": 0.1,
         "nudges": [
           {
-            "label": "injury clusters",
-            "points": -0.1,
-            "toward": "HOU"
-          },
-          {
             "label": "practice and roster status",
-            "points": -0.5,
+            "points": -0.3,
             "toward": "HOU"
           },
           {
@@ -59291,7 +59451,7 @@
             "toward": "WSH"
           }
         ],
-        "priceGapPoints": 0.8,
+        "priceGapPoints": 0.7,
         "spreadOnlyPct": 40.6
       },
       "away": "HOU",
@@ -59488,21 +59648,27 @@
           "homeWinProbability": 0.4037,
           "marketHomeMargin": -3.0,
           "marketHomeWinProbability": 0.4137
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.4066,
+          "marketHomeMargin": -3.0,
+          "marketHomeWinProbability": 0.4126
         }
       ],
       "home": "WSH",
-      "homeWinProbability": 0.4037,
+      "homeWinProbability": 0.4066,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": -3.0,
-      "marketHomeWinProbability": 0.4137,
+      "marketHomeWinProbability": 0.4126,
       "odds": {
         "book": "DraftKings",
         "detail": "HOU -3",
         "moneyline": {
           "away": "-157",
           "awayOpen": "-130",
-          "home": "+132",
+          "home": "+133",
           "homeOpen": "+110"
         },
         "openingHomeMargin": -2.5,
@@ -59514,22 +59680,63 @@
         },
         "total": 44.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "HOU",
+          "winner": "HOU"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "HOU",
+          "winner": "HOU"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "HOU",
+          "winner": "HOU"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "HOU",
+          "winner": "HOU"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "HOU",
+          "winner": "HOU"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "HOU",
+          "winner": null
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "HOU",
+          "winner": "HOU"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "HOU",
+          "winner": "HOU"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": -2.53,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4276,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873114": {
       "appVsMarket": {
-        "appPct": 53.8,
-        "gapPoints": -2.3,
+        "appPct": 55.6,
+        "gapPoints": -2.6,
         "leans": "IND",
-        "marketPct": 56.2,
-        "nudgeGapPoints": -4.0,
+        "marketPct": 58.2,
+        "nudgeGapPoints": -3.8,
         "nudges": [
           {
             "label": "injury clusters",
@@ -59538,12 +59745,12 @@
           },
           {
             "label": "practice and roster status",
-            "points": -1.5,
+            "points": -1.4,
             "toward": "IND"
           },
           {
             "label": "line movement",
-            "points": -0.4,
+            "points": -0.3,
             "toward": "IND"
           },
           {
@@ -59552,8 +59759,8 @@
             "toward": "IND"
           }
         ],
-        "priceGapPoints": -1.7,
-        "spreadOnlyPct": 57.9
+        "priceGapPoints": -1.2,
+        "spreadOnlyPct": 59.4
       },
       "away": "IND",
       "first": {
@@ -59749,58 +59956,105 @@
           "homeWinProbability": 0.5383,
           "marketHomeMargin": 2.5,
           "marketHomeWinProbability": 0.5617
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.556,
+          "marketHomeMargin": 3.0,
+          "marketHomeWinProbability": 0.5824
         }
       ],
       "home": "PHI",
-      "homeWinProbability": 0.5383,
+      "homeWinProbability": 0.556,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
-      "marketHomeMargin": 2.5,
-      "marketHomeWinProbability": 0.5617,
+      "marketHomeMargin": 3.0,
+      "marketHomeWinProbability": 0.5824,
       "odds": {
         "book": "DraftKings",
-        "detail": "PHI -2.5",
+        "detail": "PHI -3",
         "moneyline": {
-          "away": "+119",
+          "away": "+130",
           "awayOpen": "+200",
-          "home": "-141",
+          "home": "-154",
           "homeOpen": "-245"
         },
         "openingHomeMargin": 5.5,
         "spreadPrice": {
-          "away": "-112",
+          "away": "-117",
           "awayOpen": "-110",
-          "home": "-107",
+          "home": "-102",
           "homeOpen": "-110"
         },
-        "total": 41.5
+        "total": 42.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "PHI",
+          "winner": "PHI"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "IND",
+          "winner": "IND"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "PHI",
+          "winner": "PHI"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "PHI",
+          "winner": "PHI"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "PHI",
+          "winner": "PHI"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "IND",
+          "winner": "PHI"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "IND",
+          "winner": "PHI"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "PHI",
+          "winner": "PHI"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
-      "ratingBlendHomeMargin": 3.27,
+      "ratingBlendHomeMargin": 3.71,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.5934,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "ratingHomeWinProbability": 0.6056,
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873115": {
       "appVsMarket": {
-        "appPct": 68.0,
-        "gapPoints": -0.5,
+        "appPct": 67.5,
+        "gapPoints": -1.6,
         "leans": "CAR",
-        "marketPct": 68.6,
-        "nudgeGapPoints": 1.2,
+        "marketPct": 69.0,
+        "nudgeGapPoints": 0.6,
         "nudges": [
           {
             "label": "injury clusters",
-            "points": 0.1,
-            "toward": "CAR"
+            "points": -0.2,
+            "toward": "NO"
           },
           {
             "label": "practice and roster status",
-            "points": 0.1,
-            "toward": "CAR"
+            "points": -0.1,
+            "toward": "NO"
           },
           {
             "label": "line movement",
@@ -59813,7 +60067,7 @@
             "toward": "CAR"
           }
         ],
-        "priceGapPoints": 1.7,
+        "priceGapPoints": 2.1,
         "spreadOnlyPct": 66.9
       },
       "away": "NO",
@@ -59974,21 +60228,27 @@
           "homeWinProbability": 0.6805,
           "marketHomeMargin": 5.5,
           "marketHomeWinProbability": 0.6837
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.6746,
+          "marketHomeMargin": 5.5,
+          "marketHomeWinProbability": 0.6901
         }
       ],
       "home": "CAR",
-      "homeWinProbability": 0.6805,
+      "homeWinProbability": 0.6746,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": 5.5,
-      "marketHomeWinProbability": 0.6859,
+      "marketHomeWinProbability": 0.6901,
       "odds": {
         "book": "DraftKings",
         "detail": "CAR -5.5",
         "moneyline": {
-          "away": "+206",
+          "away": "+210",
           "awayOpen": "+120",
-          "home": "-249",
+          "home": "-255",
           "homeOpen": "-142"
         },
         "openingHomeMargin": 2.5,
@@ -60000,31 +60260,67 @@
         },
         "total": 45.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "CAR",
+          "winner": "CAR"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "CAR",
+          "winner": "CAR"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "CAR",
+          "winner": "CAR"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "CAR",
+          "winner": "CAR"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "CAR",
+          "winner": "CAR"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "CAR",
+          "winner": "CAR"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "CAR",
+          "winner": "CAR"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "CAR",
+          "winner": "CAR"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": 6.54,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6815,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873116": {
       "appVsMarket": {
         "appPct": 57.6,
-        "gapPoints": 1.8,
+        "gapPoints": 2.0,
         "leans": "TB",
-        "marketPct": 55.8,
+        "marketPct": 55.6,
         "nudgeGapPoints": -0.2,
         "nudges": [
           {
-            "label": "injury clusters",
-            "points": -0.1,
-            "toward": "TB"
-          },
-          {
             "label": "practice and roster status",
-            "points": -0.2,
+            "points": -0.3,
             "toward": "TB"
           },
           {
@@ -60038,7 +60334,7 @@
             "toward": "BAL"
           }
         ],
-        "priceGapPoints": -2.1,
+        "priceGapPoints": -2.3,
         "spreadOnlyPct": 57.9
       },
       "away": "TB",
@@ -60194,14 +60490,14 @@
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": 2.5,
-      "marketHomeWinProbability": 0.5579,
+      "marketHomeWinProbability": 0.556,
       "odds": {
         "book": "DraftKings",
         "detail": "BAL -2.5",
         "moneyline": {
-          "away": "+117",
+          "away": "+116",
           "awayOpen": "+215",
-          "home": "-139",
+          "home": "-138",
           "homeOpen": "-265"
         },
         "openingHomeMargin": 6.0,
@@ -60213,30 +60509,66 @@
         },
         "total": 43.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "TB",
+          "winner": "TB"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "TB",
+          "winner": "TB"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "BAL",
+          "winner": "BAL"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "TB",
+          "winner": "TB"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "TB",
+          "winner": "TB"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "BAL",
+          "winner": "BAL"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "TB",
+          "winner": "TB"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "BAL",
+          "winner": "BAL"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": 3.17,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.5906,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873117": {
       "appVsMarket": {
-        "appPct": 81.9,
-        "gapPoints": 0.7,
+        "appPct": 81.7,
+        "gapPoints": -0.2,
         "leans": "DET",
-        "marketPct": 81.2,
-        "nudgeGapPoints": 1.2,
+        "marketPct": 81.9,
+        "nudgeGapPoints": 1.0,
         "nudges": [
           {
             "label": "injury clusters",
-            "points": 0.1,
-            "toward": "DET"
-          },
-          {
-            "label": "practice and roster status",
             "points": 0.1,
             "toward": "DET"
           },
@@ -60251,7 +60583,7 @@
             "toward": "DET"
           }
         ],
-        "priceGapPoints": 0.4,
+        "priceGapPoints": 1.2,
         "spreadOnlyPct": 80.7
       },
       "away": "TEN",
@@ -60436,21 +60768,27 @@
           "homeWinProbability": 0.819,
           "marketHomeMargin": 9.5,
           "marketHomeWinProbability": 0.8115
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.8173,
+          "marketHomeMargin": 9.5,
+          "marketHomeWinProbability": 0.8189
         }
       ],
       "home": "DET",
-      "homeWinProbability": 0.819,
+      "homeWinProbability": 0.8173,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": 9.5,
-      "marketHomeWinProbability": 0.8115,
+      "marketHomeWinProbability": 0.8189,
       "odds": {
         "book": "DraftKings",
         "detail": "DET -9.5",
         "moneyline": {
-          "away": "+410",
+          "away": "+431",
           "awayOpen": "+280",
-          "home": "-542",
+          "home": "-575",
           "homeOpen": "-355"
         },
         "openingHomeMargin": 7.5,
@@ -60460,24 +60798,65 @@
           "home": "-111",
           "homeOpen": "-110"
         },
-        "total": 54.5
+        "total": 53.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "TEN",
+          "winner": "DET"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "TEN",
+          "winner": "DET"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "TEN",
+          "winner": "DET"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "TEN",
+          "winner": "DET"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "DET",
+          "winner": "DET"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "TEN",
+          "winner": "DET"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "DET",
+          "winner": "DET"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "TEN",
+          "winner": "DET"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": 11.3,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.7925,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873118": {
       "appVsMarket": {
-        "appPct": 63.2,
-        "gapPoints": 5.0,
+        "appPct": 64.4,
+        "gapPoints": 3.6,
         "leans": "LV",
-        "marketPct": 58.2,
-        "nudgeGapPoints": 5.3,
+        "marketPct": 60.8,
+        "nudgeGapPoints": 5.0,
         "nudges": [
           {
             "label": "injury clusters",
@@ -60486,7 +60865,7 @@
           },
           {
             "label": "practice and roster status",
-            "points": 0.8,
+            "points": 0.5,
             "toward": "LV"
           },
           {
@@ -60496,12 +60875,12 @@
           },
           {
             "label": "rest and team form",
-            "points": 3.5,
+            "points": 3.4,
             "toward": "LV"
           }
         ],
-        "priceGapPoints": 0.4,
-        "spreadOnlyPct": 57.9
+        "priceGapPoints": 1.4,
+        "spreadOnlyPct": 59.4
       },
       "away": "LAC",
       "first": {
@@ -60685,48 +61064,95 @@
           "homeWinProbability": 0.6321,
           "marketHomeMargin": 2.5,
           "marketHomeWinProbability": 0.5824
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.6441,
+          "marketHomeMargin": 3.0,
+          "marketHomeWinProbability": 0.6077
         }
       ],
       "home": "LV",
-      "homeWinProbability": 0.6321,
+      "homeWinProbability": 0.6441,
       "kickoff": "2026-12-13T21:05Z",
       "late": false,
-      "marketHomeMargin": 2.5,
-      "marketHomeWinProbability": 0.5824,
+      "marketHomeMargin": 3.0,
+      "marketHomeWinProbability": 0.6077,
       "odds": {
         "book": "DraftKings",
-        "detail": "LV -2.5",
+        "detail": "LV -3",
         "moneyline": {
-          "away": "+130",
+          "away": "+145",
           "awayOpen": "-245",
-          "home": "-154",
+          "home": "-172",
           "homeOpen": "+200"
         },
         "openingHomeMargin": -5.5,
         "spreadPrice": {
-          "away": "-102",
+          "away": "-109",
           "awayOpen": "-110",
-          "home": "-118",
+          "home": "-110",
           "homeOpen": "-110"
         },
         "total": 43.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "LV",
+          "winner": "LV"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "LV",
+          "winner": "LV"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "LV",
+          "winner": "LV"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "LV",
+          "winner": "LV"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "LV",
+          "winner": "LV"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "LAC",
+          "winner": "LAC"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "LAC",
+          "winner": "LV"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "LV",
+          "winner": "LV"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
-      "ratingBlendHomeMargin": 3.32,
+      "ratingBlendHomeMargin": 3.76,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.5947,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "ratingHomeWinProbability": 0.6069,
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873119": {
       "appVsMarket": {
-        "appPct": 39.6,
-        "gapPoints": -3.7,
+        "appPct": 39.5,
+        "gapPoints": -3.4,
         "leans": "KC",
-        "marketPct": 43.3,
-        "nudgeGapPoints": -2.6,
+        "marketPct": 42.9,
+        "nudgeGapPoints": -2.7,
         "nudges": [
           {
             "label": "practice and roster status",
@@ -60744,7 +61170,7 @@
             "toward": "KC"
           }
         ],
-        "priceGapPoints": 1.2,
+        "priceGapPoints": 0.7,
         "spreadOnlyPct": 42.1
       },
       "away": "KC",
@@ -60923,21 +61349,27 @@
           "homeWinProbability": 0.3955,
           "marketHomeMargin": -2.5,
           "marketHomeWinProbability": 0.4329
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.3949,
+          "marketHomeMargin": -2.5,
+          "marketHomeWinProbability": 0.4286
         }
       ],
       "home": "CIN",
-      "homeWinProbability": 0.3955,
+      "homeWinProbability": 0.3949,
       "kickoff": "2026-12-13T18:00Z",
       "late": false,
       "marketHomeMargin": -2.5,
-      "marketHomeWinProbability": 0.4329,
+      "marketHomeWinProbability": 0.4286,
       "odds": {
         "book": "DraftKings",
         "detail": "KC -2.5",
         "moneyline": {
-          "away": "-144",
+          "away": "-147",
           "awayOpen": "-105",
-          "home": "+122",
+          "home": "+124",
           "homeOpen": "-115"
         },
         "openingHomeMargin": 1.5,
@@ -60949,21 +61381,62 @@
         },
         "total": 47.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "KC",
+          "winner": "KC"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "CIN",
+          "winner": "CIN"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "KC",
+          "winner": "KC"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "KC",
+          "winner": "KC"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "KC",
+          "winner": "KC"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "KC",
+          "winner": "KC"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "KC",
+          "winner": "KC"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "CIN",
+          "winner": "KC"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": -2.08,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4402,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873120": {
       "appVsMarket": {
-        "appPct": 67.7,
-        "gapPoints": -1.7,
+        "appPct": 67.8,
+        "gapPoints": -2.1,
         "leans": "SF",
-        "marketPct": 69.5,
+        "marketPct": 70.0,
         "nudgeGapPoints": 0.9,
         "nudges": [
           {
@@ -60973,7 +61446,7 @@
           },
           {
             "label": "practice and roster status",
-            "points": -0.2,
+            "points": -0.1,
             "toward": "LAR"
           },
           {
@@ -60987,7 +61460,7 @@
             "toward": "SF"
           }
         ],
-        "priceGapPoints": 2.6,
+        "priceGapPoints": 3.1,
         "spreadOnlyPct": 66.9
       },
       "away": "LAR",
@@ -61184,58 +61657,110 @@
           "homeWinProbability": 0.6774,
           "marketHomeMargin": 5.5,
           "marketHomeWinProbability": 0.6949
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.6782,
+          "marketHomeMargin": 5.5,
+          "marketHomeWinProbability": 0.6995
         }
       ],
       "home": "SF",
-      "homeWinProbability": 0.6774,
+      "homeWinProbability": 0.6782,
       "kickoff": "2026-12-13T21:25Z",
       "late": false,
       "marketHomeMargin": 5.5,
-      "marketHomeWinProbability": 0.6949,
+      "marketHomeWinProbability": 0.6995,
       "odds": {
         "book": "DraftKings",
         "detail": "SF -5.5",
         "moneyline": {
-          "away": "+215",
+          "away": "+220",
           "awayOpen": "-120",
-          "home": "-261",
+          "home": "-267",
           "homeOpen": "+100"
         },
         "openingHomeMargin": -1.5,
         "spreadPrice": {
-          "away": "-106",
+          "away": "-103",
           "awayOpen": "-105",
-          "home": "-114",
+          "home": "-116",
           "homeOpen": "-115"
         },
         "total": 46.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "SF",
+          "winner": "SF"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "SF",
+          "winner": "SF"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "LAR",
+          "winner": "SF"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "LAR",
+          "winner": "SF"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "SF",
+          "winner": "SF"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "SF",
+          "winner": "SF"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "SF",
+          "winner": "SF"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "LAR",
+          "winner": "SF"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": 6.12,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6707,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873121": {
       "appVsMarket": {
-        "appPct": 71.6,
-        "gapPoints": -3.7,
+        "appPct": 74.4,
+        "gapPoints": -3.2,
         "leans": "NYG",
-        "marketPct": 75.4,
-        "nudgeGapPoints": -0.8,
+        "marketPct": 77.6,
+        "nudgeGapPoints": -0.6,
         "nudges": [
           {
             "label": "injury clusters",
-            "points": 0.1,
-            "toward": "SEA"
+            "points": -0.1,
+            "toward": "NYG"
           },
           {
             "label": "practice and roster status",
-            "points": -0.4,
+            "points": -0.3,
             "toward": "NYG"
+          },
+          {
+            "label": "line movement",
+            "points": 0.1,
+            "toward": "SEA"
           },
           {
             "label": "rest and team form",
@@ -61243,8 +61768,8 @@
             "toward": "NYG"
           }
         ],
-        "priceGapPoints": 2.9,
-        "spreadOnlyPct": 72.4
+        "priceGapPoints": 2.6,
+        "spreadOnlyPct": 75.0
       },
       "away": "NYG",
       "first": {
@@ -61434,52 +61959,99 @@
           "homeWinProbability": 0.7164,
           "marketHomeMargin": 7.5,
           "marketHomeWinProbability": 0.7536
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.7439,
+          "marketHomeMargin": 8.5,
+          "marketHomeWinProbability": 0.7759
         }
       ],
       "home": "SEA",
-      "homeWinProbability": 0.7164,
+      "homeWinProbability": 0.7439,
       "kickoff": "2026-12-13T21:25Z",
       "late": false,
-      "marketHomeMargin": 7.5,
-      "marketHomeWinProbability": 0.7536,
+      "marketHomeMargin": 8.5,
+      "marketHomeWinProbability": 0.7759,
       "odds": {
         "book": "DraftKings",
-        "detail": "SEA -7.5",
+        "detail": "SEA -8.5",
         "moneyline": {
-          "away": "+290",
+          "away": "+329",
           "awayOpen": "+280",
-          "home": "-363",
+          "home": "-418",
           "homeOpen": "-355"
         },
         "openingHomeMargin": 7.5,
         "spreadPrice": {
-          "away": "-116",
+          "away": "-114",
           "awayOpen": "-110",
-          "home": "-104",
+          "home": "-105",
           "homeOpen": "-110"
         },
-        "total": 40.5
+        "total": 39.5
       },
-      "outsidePicks": {},
-      "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption",
-      "ratingBlendHomeMargin": 7.96,
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "SEA",
+          "winner": "SEA"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "SEA",
+          "winner": "SEA"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "SEA",
+          "winner": "SEA"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "SEA",
+          "winner": "SEA"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "SEA",
+          "winner": "SEA"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "SEA",
+          "winner": "SEA"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "SEA",
+          "winner": "SEA"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "NYG",
+          "winner": "SEA"
+        }
+      },
+      "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
+      "ratingBlendHomeMargin": 8.84,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.7172,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "ratingHomeWinProbability": 0.7383,
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873122": {
       "appVsMarket": {
-        "appPct": 40.6,
+        "appPct": 40.4,
         "gapPoints": -2.9,
         "leans": "BUF",
-        "marketPct": 43.5,
-        "nudgeGapPoints": -1.6,
+        "marketPct": 43.3,
+        "nudgeGapPoints": -1.8,
         "nudges": [
           {
             "label": "practice and roster status",
-            "points": -0.4,
+            "points": -0.7,
             "toward": "BUF"
           },
           {
@@ -61493,7 +62065,7 @@
             "toward": "BUF"
           }
         ],
-        "priceGapPoints": 1.3,
+        "priceGapPoints": 1.2,
         "spreadOnlyPct": 42.1
       },
       "away": "BUF",
@@ -61672,21 +62244,27 @@
           "homeWinProbability": 0.4059,
           "marketHomeMargin": -2.5,
           "marketHomeWinProbability": 0.4347
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.4036,
+          "marketHomeMargin": -2.5,
+          "marketHomeWinProbability": 0.4329
         }
       ],
       "home": "GB",
-      "homeWinProbability": 0.4059,
+      "homeWinProbability": 0.4036,
       "kickoff": "2026-12-14T01:20Z",
       "late": false,
       "marketHomeMargin": -2.5,
-      "marketHomeWinProbability": 0.4347,
+      "marketHomeWinProbability": 0.4329,
       "odds": {
         "book": "DraftKings",
         "detail": "BUF -2.5",
         "moneyline": {
-          "away": "-143",
+          "away": "-144",
           "awayOpen": "+100",
-          "home": "+121",
+          "home": "+122",
           "homeOpen": "-120"
         },
         "openingHomeMargin": 1.5,
@@ -61696,33 +62274,69 @@
           "home": "-105",
           "homeOpen": "-105"
         },
-        "total": 49.5
+        "total": 50.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "GB",
+          "winner": "GB"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "GB",
+          "winner": "GB"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "BUF",
+          "winner": "BUF"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "GB",
+          "winner": "GB"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "GB",
+          "winner": "GB"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "BUF",
+          "winner": "BUF"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "GB",
+          "winner": "GB"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "BUF",
+          "winner": "BUF"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": -2.43,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4304,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873123": {
       "appVsMarket": {
-        "appPct": 69.3,
-        "gapPoints": -2.7,
+        "appPct": 69.6,
+        "gapPoints": -2.8,
         "leans": "PIT",
-        "marketPct": 72.0,
-        "nudgeGapPoints": -0.4,
+        "marketPct": 72.5,
+        "nudgeGapPoints": -0.1,
         "nudges": [
           {
-            "label": "injury clusters",
-            "points": -0.2,
-            "toward": "PIT"
-          },
-          {
             "label": "practice and roster status",
-            "points": -0.2,
+            "points": -0.1,
             "toward": "PIT"
           },
           {
@@ -61736,7 +62350,7 @@
             "toward": "PIT"
           }
         ],
-        "priceGapPoints": 2.3,
+        "priceGapPoints": 2.8,
         "spreadOnlyPct": 69.7
       },
       "away": "PIT",
@@ -61921,21 +62535,27 @@
           "homeWinProbability": 0.6931,
           "marketHomeMargin": 6.5,
           "marketHomeWinProbability": 0.7205
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.6961,
+          "marketHomeMargin": 6.5,
+          "marketHomeWinProbability": 0.7245
         }
       ],
       "home": "JAX",
-      "homeWinProbability": 0.6931,
+      "homeWinProbability": 0.6961,
       "kickoff": "2026-12-15T01:15Z",
       "late": false,
       "marketHomeMargin": 6.5,
-      "marketHomeWinProbability": 0.7199,
+      "marketHomeWinProbability": 0.7245,
       "odds": {
         "book": "DraftKings",
         "detail": "JAX -6.5",
         "moneyline": {
-          "away": "+243",
+          "away": "+249",
           "awayOpen": "+140",
-          "home": "-299",
+          "home": "-306",
           "homeOpen": "-166"
         },
         "openingHomeMargin": 3.0,
@@ -61947,21 +62567,62 @@
         },
         "total": 38.5
       },
-      "outsidePicks": {},
+      "outsidePicks": {
+        "cbs": {
+          "label": "CBS Sports experts, consensus",
+          "spread": "PIT",
+          "winner": "JAX"
+        },
+        "cbs-breech": {
+          "label": "CBS Sports, John Breech",
+          "spread": "PIT",
+          "winner": "JAX"
+        },
+        "cbs-dubin": {
+          "label": "CBS Sports, Jared Dubin",
+          "spread": "PIT",
+          "winner": "JAX"
+        },
+        "cbs-eisenberg": {
+          "label": "CBS Sports, Jamey Eisenberg",
+          "spread": "PIT",
+          "winner": "JAX"
+        },
+        "cbs-prisco": {
+          "label": "CBS Sports, Pete Prisco",
+          "spread": "JAX",
+          "winner": "JAX"
+        },
+        "cbs-richard": {
+          "label": "CBS Sports, Dave Richard",
+          "spread": "PIT",
+          "winner": "JAX"
+        },
+        "cbs-sullivan": {
+          "label": "CBS Sports, Tyler Sullivan",
+          "spread": "JAX",
+          "winner": "JAX"
+        },
+        "cbs-wilson": {
+          "label": "CBS Sports, Ryan Wilson",
+          "spread": "PIT",
+          "winner": "JAX"
+        }
+      },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": 7.41,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.7036,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 14
     },
     "401873124": {
       "appVsMarket": {
         "appPct": 9.4,
-        "gapPoints": -2.7,
+        "gapPoints": -2.9,
         "leans": "SF",
-        "marketPct": 12.2,
+        "marketPct": 12.3,
         "nudgeGapPoints": -1.5,
         "nudges": [
           {
@@ -61970,7 +62631,7 @@
             "toward": "SF"
           }
         ],
-        "priceGapPoints": 1.3,
+        "priceGapPoints": 1.4,
         "spreadOnlyPct": 10.9
       },
       "away": "SF",
@@ -62126,14 +62787,14 @@
       "kickoff": "2026-12-18T01:15Z",
       "late": false,
       "marketHomeMargin": -13.5,
-      "marketHomeWinProbability": 0.1217,
+      "marketHomeWinProbability": 0.123,
       "odds": {
         "book": "DraftKings",
         "detail": "SF -13.5",
         "moneyline": {
           "away": "-1060",
           "awayOpen": "+120",
-          "home": "+690",
+          "home": "+680",
           "homeOpen": "-142"
         },
         "openingHomeMargin": 2.5,
@@ -62150,7 +62811,7 @@
       "ratingBlendHomeMargin": -14.07,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.155,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -62348,14 +63009,14 @@
       "kickoff": "2026-12-19T22:00Z",
       "late": false,
       "marketHomeMargin": -7.5,
-      "marketHomeWinProbability": 0.2175,
+      "marketHomeWinProbability": 0.2179,
       "odds": {
         "book": "DraftKings",
         "detail": "SEA -7.5",
         "moneyline": {
           "away": "-437",
           "awayOpen": "-105",
-          "home": "+342",
+          "home": "+341",
           "homeOpen": "-115"
         },
         "openingHomeMargin": 1.5,
@@ -62372,7 +63033,7 @@
       "ratingBlendHomeMargin": -7.13,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.3034,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -62557,21 +63218,21 @@
           "home": "-110",
           "homeOpen": "-110"
         },
-        "total": 52.5
+        "total": 51.5
       },
       "outsidePicks": {},
       "probabilitySource": "Calibrated market line + rolling team state + rest",
       "ratingBlendHomeMargin": 2.76,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.579,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
     "401873127": {
       "appVsMarket": {
         "appPct": 68.2,
-        "gapPoints": 0.5,
+        "gapPoints": 0.4,
         "leans": "WSH",
         "marketPct": 67.7,
         "nudgeGapPoints": 1.3,
@@ -62744,12 +63405,12 @@
       "kickoff": "2026-12-20T18:00Z",
       "late": false,
       "marketHomeMargin": 5.5,
-      "marketHomeWinProbability": 0.6765,
+      "marketHomeWinProbability": 0.6772,
       "odds": {
         "book": "DraftKings",
         "detail": "WSH -5.5",
         "moneyline": {
-          "away": "+197",
+          "away": "+198",
           "awayOpen": "+154",
           "home": "-238",
           "homeOpen": "-185"
@@ -62768,16 +63429,16 @@
       "ratingBlendHomeMargin": 6.07,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6692,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
     "401873128": {
       "appVsMarket": {
         "appPct": 59.7,
-        "gapPoints": 2.8,
+        "gapPoints": 3.1,
         "leans": "PIT",
-        "marketPct": 56.9,
+        "marketPct": 56.6,
         "nudgeGapPoints": 1.9,
         "nudges": [
           {
@@ -62786,7 +63447,7 @@
             "toward": "PIT"
           }
         ],
-        "priceGapPoints": -1.0,
+        "priceGapPoints": -1.3,
         "spreadOnlyPct": 57.9
       },
       "away": "BAL",
@@ -62924,14 +63585,14 @@
       "kickoff": "2026-12-20T18:00Z",
       "late": false,
       "marketHomeMargin": 2.5,
-      "marketHomeWinProbability": 0.5689,
+      "marketHomeWinProbability": 0.566,
       "odds": {
         "book": "DraftKings",
         "detail": "PIT -2.5",
         "moneyline": {
-          "away": "+123",
+          "away": "+121",
           "awayOpen": "-135",
-          "home": "-145",
+          "home": "-144",
           "homeOpen": "+114"
         },
         "openingHomeMargin": -2.5,
@@ -62948,7 +63609,7 @@
       "ratingBlendHomeMargin": 2.88,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.5823,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -63146,7 +63807,7 @@
       "ratingBlendHomeMargin": -2.74,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4216,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -63332,7 +63993,7 @@
       "ratingBlendHomeMargin": 3.89,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6104,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -63341,7 +64002,7 @@
         "appPct": 58.9,
         "gapPoints": 2.9,
         "leans": "TEN",
-        "marketPct": 56.0,
+        "marketPct": 55.9,
         "nudgeGapPoints": 1.0,
         "nudges": [
           {
@@ -63482,14 +64143,14 @@
       "kickoff": "2026-12-20T18:00Z",
       "late": false,
       "marketHomeMargin": 2.5,
-      "marketHomeWinProbability": 0.5598,
+      "marketHomeWinProbability": 0.5591,
       "odds": {
         "book": "DraftKings",
         "detail": "TEN -2.5",
         "moneyline": {
           "away": "+118",
           "awayOpen": "-125",
-          "home": "-140",
+          "home": "-139",
           "homeOpen": "+105"
         },
         "openingHomeMargin": -1.5,
@@ -63506,7 +64167,7 @@
       "ratingBlendHomeMargin": 2.97,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.5849,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -63680,7 +64341,7 @@
         },
         "openingHomeMargin": 3.0,
         "spreadPrice": {
-          "away": "-103",
+          "away": "-104",
           "awayOpen": "-110",
           "home": "-116",
           "homeOpen": "-110"
@@ -63692,7 +64353,7 @@
       "ratingBlendHomeMargin": -1.14,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4671,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -63896,16 +64557,16 @@
       "ratingBlendHomeMargin": 14.89,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.8587,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
     "401873134": {
       "appVsMarket": {
         "appPct": 68.9,
-        "gapPoints": -0.3,
+        "gapPoints": -0.2,
         "leans": "TB",
-        "marketPct": 69.2,
+        "marketPct": 69.1,
         "nudgeGapPoints": 0.6,
         "nudges": [
           {
@@ -63914,7 +64575,7 @@
             "toward": "TB"
           }
         ],
-        "priceGapPoints": 0.9,
+        "priceGapPoints": 0.8,
         "spreadOnlyPct": 68.3
       },
       "away": "NO",
@@ -64064,14 +64725,14 @@
       "kickoff": "2026-12-20T18:00Z",
       "late": false,
       "marketHomeMargin": 6.0,
-      "marketHomeWinProbability": 0.6919,
+      "marketHomeWinProbability": 0.691,
       "odds": {
         "book": "DraftKings",
         "detail": "TB -6",
         "moneyline": {
-          "away": "+212",
+          "away": "+211",
           "awayOpen": "+170",
-          "home": "-257",
+          "home": "-256",
           "homeOpen": "-205"
         },
         "openingHomeMargin": 3.5,
@@ -64088,7 +64749,7 @@
       "ratingBlendHomeMargin": 6.6,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6829,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -64316,16 +64977,16 @@
       "ratingBlendHomeMargin": -1.92,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4448,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
     "401873136": {
       "appVsMarket": {
         "appPct": 70.0,
-        "gapPoints": 0.7,
+        "gapPoints": 0.4,
         "leans": "LAR",
-        "marketPct": 69.4,
+        "marketPct": 69.7,
         "nudgeGapPoints": 0.4,
         "nudges": [
           {
@@ -64334,7 +64995,7 @@
             "toward": "LAR"
           }
         ],
-        "priceGapPoints": -0.3,
+        "priceGapPoints": -0.0,
         "spreadOnlyPct": 69.7
       },
       "away": "DAL",
@@ -64502,21 +65163,21 @@
       "kickoff": "2026-12-20T21:25Z",
       "late": false,
       "marketHomeMargin": 6.5,
-      "marketHomeWinProbability": 0.694,
+      "marketHomeWinProbability": 0.6967,
       "odds": {
         "book": "DraftKings",
         "detail": "LAR -6.5",
         "moneyline": {
-          "away": "+214",
+          "away": "+217",
           "awayOpen": "+195",
-          "home": "-260",
+          "home": "-263",
           "homeOpen": "-238"
         },
         "openingHomeMargin": 5.5,
         "spreadPrice": {
           "away": "-110",
           "awayOpen": "-110",
-          "home": "-110",
+          "home": "-109",
           "homeOpen": "-110"
         },
         "total": 51.5
@@ -64526,16 +65187,16 @@
       "ratingBlendHomeMargin": 7.22,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6988,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
     "401873137": {
       "appVsMarket": {
         "appPct": 36.0,
-        "gapPoints": 1.3,
+        "gapPoints": 1.5,
         "leans": "DEN",
-        "marketPct": 34.7,
+        "marketPct": 34.5,
         "nudgeGapPoints": -0.1,
         "nudges": [
           {
@@ -64544,7 +65205,7 @@
             "toward": "DEN"
           }
         ],
-        "priceGapPoints": -1.4,
+        "priceGapPoints": -1.6,
         "spreadOnlyPct": 36.0
       },
       "away": "DEN",
@@ -64694,14 +65355,14 @@
       "kickoff": "2026-12-20T21:25Z",
       "late": false,
       "marketHomeMargin": -4.5,
-      "marketHomeWinProbability": 0.347,
+      "marketHomeWinProbability": 0.3447,
       "odds": {
         "book": "DraftKings",
         "detail": "DEN -4.5",
         "moneyline": {
-          "away": "-212",
+          "away": "-214",
           "awayOpen": "-218",
-          "home": "+177",
+          "home": "+179",
           "homeOpen": "+180"
         },
         "openingHomeMargin": -4.5,
@@ -64718,25 +65379,25 @@
       "ratingBlendHomeMargin": -4.41,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.3752,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
     "401873138": {
       "appVsMarket": {
-        "appPct": 58.3,
-        "gapPoints": 1.9,
+        "appPct": 58.1,
+        "gapPoints": 2.5,
         "leans": "MIN",
-        "marketPct": 56.4,
-        "nudgeGapPoints": 0.4,
+        "marketPct": 55.5,
+        "nudgeGapPoints": 0.2,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": 0.4,
+            "points": 0.2,
             "toward": "MIN"
           }
         ],
-        "priceGapPoints": -1.5,
+        "priceGapPoints": -2.3,
         "spreadOnlyPct": 57.9
       },
       "away": "DET",
@@ -64903,28 +65564,34 @@
           "homeWinProbability": 0.5829,
           "marketHomeMargin": 2.5,
           "marketHomeWinProbability": 0.5653
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.5807,
+          "marketHomeMargin": 2.5,
+          "marketHomeWinProbability": 0.5553
         }
       ],
       "home": "MIN",
-      "homeWinProbability": 0.5829,
+      "homeWinProbability": 0.5807,
       "kickoff": "2026-12-21T01:20Z",
       "late": false,
       "marketHomeMargin": 2.5,
-      "marketHomeWinProbability": 0.5635,
+      "marketHomeWinProbability": 0.5553,
       "odds": {
         "book": "DraftKings",
         "detail": "MIN -2.5",
         "moneyline": {
-          "away": "+120",
+          "away": "+116",
           "awayOpen": "-125",
-          "home": "-142",
+          "home": "-137",
           "homeOpen": "+105"
         },
         "openingHomeMargin": -1.5,
         "spreadPrice": {
-          "away": "-104",
+          "away": "-110",
           "awayOpen": "-110",
-          "home": "-115",
+          "home": "-110",
           "homeOpen": "-110"
         },
         "total": 45.5
@@ -64934,26 +65601,26 @@
       "ratingBlendHomeMargin": 1.39,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.5401,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
     "401873139": {
       "appVsMarket": {
-        "appPct": 80.9,
-        "gapPoints": -0.3,
+        "appPct": 75.1,
+        "gapPoints": -4.1,
         "leans": "KC",
-        "marketPct": 81.3,
-        "nudgeGapPoints": 0.2,
+        "marketPct": 79.2,
+        "nudgeGapPoints": 0.1,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": 0.2,
+            "points": 0.1,
             "toward": "KC"
           }
         ],
-        "priceGapPoints": 0.6,
-        "spreadOnlyPct": 80.7
+        "priceGapPoints": 4.2,
+        "spreadOnlyPct": 75.0
       },
       "away": "NE",
       "first": {
@@ -65101,38 +65768,44 @@
           "homeWinProbability": 0.8091,
           "marketHomeMargin": 9.5,
           "marketHomeWinProbability": 0.8133
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.7514,
+          "marketHomeMargin": 8.5,
+          "marketHomeWinProbability": 0.792
         }
       ],
       "home": "KC",
-      "homeWinProbability": 0.8091,
+      "homeWinProbability": 0.7514,
       "kickoff": "2026-12-22T01:15Z",
       "late": false,
-      "marketHomeMargin": 9.5,
-      "marketHomeWinProbability": 0.8126,
+      "marketHomeMargin": 8.5,
+      "marketHomeWinProbability": 0.792,
       "odds": {
         "book": "DraftKings",
-        "detail": "KC -9.5",
+        "detail": "KC -8.5",
         "moneyline": {
-          "away": "+413",
+          "away": "+362",
           "awayOpen": "+120",
-          "home": "-546",
+          "home": "-468",
           "homeOpen": "-142"
         },
         "openingHomeMargin": 2.5,
         "spreadPrice": {
           "away": "-110",
           "awayOpen": "-110",
-          "home": "-110",
+          "home": "-109",
           "homeOpen": "-110"
         },
-        "total": 42.5
+        "total": 41.5
       },
       "outsidePicks": {},
       "probabilitySource": "Calibrated market line + rolling team state + rest",
-      "ratingBlendHomeMargin": 9.54,
+      "ratingBlendHomeMargin": 8.67,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.7545,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "ratingHomeWinProbability": 0.7341,
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 15
     },
@@ -65330,7 +66003,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -65516,7 +66189,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -65720,7 +66393,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -65924,7 +66597,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -66104,7 +66777,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -66284,7 +66957,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -66464,21 +67137,21 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
     "401873147": {
       "appVsMarket": {
-        "appPct": 63.4,
-        "gapPoints": 0.4,
+        "appPct": 63.2,
+        "gapPoints": 0.2,
         "leans": "MIN",
         "marketPct": 63.1,
-        "nudgeGapPoints": 0.4,
+        "nudgeGapPoints": 0.2,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": 0.4,
+            "points": 0.2,
             "toward": "MIN"
           }
         ],
@@ -66637,10 +67310,16 @@
           "homeWinProbability": 0.6345,
           "marketHomeMargin": 4.2,
           "marketHomeWinProbability": 0.6306
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.6324,
+          "marketHomeMargin": 4.2,
+          "marketHomeWinProbability": 0.6306
         }
       ],
       "home": "MIN",
-      "homeWinProbability": 0.6345,
+      "homeWinProbability": 0.6324,
       "kickoff": "2026-12-27T05:00Z",
       "late": false,
       "marketHomeMargin": 4.2,
@@ -66668,7 +67347,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -66878,7 +67557,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -67064,7 +67743,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -67262,21 +67941,21 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
     "401873151": {
       "appVsMarket": {
-        "appPct": 35.4,
-        "gapPoints": -0.4,
+        "appPct": 35.3,
+        "gapPoints": -0.5,
         "leans": "NE",
         "marketPct": 35.8,
-        "nudgeGapPoints": -0.4,
+        "nudgeGapPoints": -0.5,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": -0.4,
+            "points": -0.5,
             "toward": "NE"
           }
         ],
@@ -67423,10 +68102,16 @@
           "homeWinProbability": 0.3544,
           "marketHomeMargin": -4.58,
           "marketHomeWinProbability": 0.3581
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.3532,
+          "marketHomeMargin": -4.58,
+          "marketHomeWinProbability": 0.3581
         }
       ],
       "home": "NYJ",
-      "homeWinProbability": 0.3544,
+      "homeWinProbability": 0.3532,
       "kickoff": "2026-12-27T18:00Z",
       "late": false,
       "marketHomeMargin": -4.58,
@@ -67454,7 +68139,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -67646,7 +68331,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -67856,7 +68541,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -68060,7 +68745,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -68258,7 +68943,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 16
     },
@@ -68426,21 +69111,21 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
     "401873157": {
       "appVsMarket": {
-        "appPct": 54.3,
-        "gapPoints": -0.4,
+        "appPct": 54.5,
+        "gapPoints": -0.3,
         "leans": "DEN",
         "marketPct": 54.7,
-        "nudgeGapPoints": -0.4,
+        "nudgeGapPoints": -0.3,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": -0.4,
+            "points": -0.3,
             "toward": "DEN"
           }
         ],
@@ -68605,10 +69290,16 @@
           "homeWinProbability": 0.5434,
           "marketHomeMargin": 1.5,
           "marketHomeWinProbability": 0.5474
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.5446,
+          "marketHomeMargin": 1.5,
+          "marketHomeWinProbability": 0.5474
         }
       ],
       "home": "NE",
-      "homeWinProbability": 0.5434,
+      "homeWinProbability": 0.5446,
       "kickoff": "2027-01-03T05:00Z",
       "late": false,
       "marketHomeMargin": 1.5,
@@ -68636,7 +69327,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -68828,7 +69519,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -69032,7 +69723,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -69224,7 +69915,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -69416,7 +70107,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -69584,21 +70275,21 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
     "401873163": {
       "appVsMarket": {
-        "appPct": 39.0,
-        "gapPoints": -0.9,
+        "appPct": 39.2,
+        "gapPoints": -0.7,
         "leans": "MIN",
         "marketPct": 39.9,
-        "nudgeGapPoints": -0.9,
+        "nudgeGapPoints": -0.7,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": -0.9,
+            "points": -0.7,
             "toward": "MIN"
           }
         ],
@@ -69733,10 +70424,16 @@
           "homeWinProbability": 0.3895,
           "marketHomeMargin": -3.23,
           "marketHomeWinProbability": 0.3988
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.3916,
+          "marketHomeMargin": -3.23,
+          "marketHomeWinProbability": 0.3988
         }
       ],
       "home": "NYJ",
-      "homeWinProbability": 0.3895,
+      "homeWinProbability": 0.3916,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": -3.23,
@@ -69764,7 +70461,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -69932,7 +70629,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -70124,7 +70821,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -70304,7 +71001,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -70502,7 +71199,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -70688,7 +71385,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -70880,7 +71577,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -71090,7 +71787,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -71270,7 +71967,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 17
     },
@@ -71444,21 +72141,21 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
     "401873173": {
       "appVsMarket": {
-        "appPct": 54.0,
-        "gapPoints": -0.7,
+        "appPct": 53.8,
+        "gapPoints": -0.9,
         "leans": "CHI",
         "marketPct": 54.7,
-        "nudgeGapPoints": -0.7,
+        "nudgeGapPoints": -0.9,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": -0.7,
+            "points": -0.9,
             "toward": "CHI"
           }
         ],
@@ -71611,10 +72308,16 @@
           "homeWinProbability": 0.5404,
           "marketHomeMargin": 1.5,
           "marketHomeWinProbability": 0.5474
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.5381,
+          "marketHomeMargin": 1.5,
+          "marketHomeWinProbability": 0.5474
         }
       ],
       "home": "MIN",
-      "homeWinProbability": 0.5404,
+      "homeWinProbability": 0.5381,
       "kickoff": "2027-01-10T05:00Z",
       "late": false,
       "marketHomeMargin": 1.5,
@@ -71642,7 +72345,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -71822,7 +72525,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -72026,7 +72729,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -72230,7 +72933,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -72410,7 +73113,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -72608,7 +73311,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -72794,21 +73497,21 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
     "401873180": {
       "appVsMarket": {
-        "appPct": 81.8,
-        "gapPoints": 0.9,
+        "appPct": 81.9,
+        "gapPoints": 1.0,
         "leans": "NE",
         "marketPct": 81.0,
-        "nudgeGapPoints": 0.9,
+        "nudgeGapPoints": 1.0,
         "nudges": [
           {
             "label": "rest and team form",
-            "points": 0.9,
+            "points": 1.0,
             "toward": "NE"
           }
         ],
@@ -72967,10 +73670,16 @@
           "homeWinProbability": 0.8183,
           "marketHomeMargin": 9.6,
           "marketHomeWinProbability": 0.8095
+        },
+        {
+          "at": "2026-12-11T07:37:45.053174Z",
+          "homeWinProbability": 0.8191,
+          "marketHomeMargin": 9.6,
+          "marketHomeWinProbability": 0.8095
         }
       ],
       "home": "NE",
-      "homeWinProbability": 0.8183,
+      "homeWinProbability": 0.8191,
       "kickoff": "2027-01-10T05:00Z",
       "late": false,
       "marketHomeMargin": 9.6,
@@ -72998,7 +73707,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -73172,7 +73881,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -73370,7 +74079,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -73550,7 +74259,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -73754,7 +74463,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -73958,7 +74667,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -74144,7 +74853,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     },
@@ -74306,7 +75015,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-10T10:21:58.220162Z",
+      "recordedAt": "2026-12-11T07:37:45.053174Z",
       "travelApplied": null,
       "week": 18
     }
