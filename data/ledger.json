@@ -74596,13 +74596,16 @@
         "spreadOnlyPct": 83.1
       },
       "away": "BAL",
+      "closingHomeMargin": 10.5,
+      "closingHomeWinProbability": 0.8217,
       "first": {
         "at": "2026-09-07T02:58:57.414173Z",
         "homeWinProbability": 0.5786,
         "marketHomeMargin": 2.5,
         "marketHomeWinProbability": 0.5786
       },
-      "frozen": false,
+      "frozen": true,
+      "frozenAt": "2027-01-01T02:42:27.132917Z",
       "history": [
         {
           "at": "2026-09-07T02:58:57.414173Z",
@@ -74868,10 +74871,10 @@
     "401873157": {
       "appVsMarket": {
         "appPct": 40.6,
-        "gapPoints": -3.0,
+        "gapPoints": -3.1,
         "leans": "DEN",
         "marketPct": 43.6,
-        "nudgeGapPoints": -1.5,
+        "nudgeGapPoints": -1.6,
         "nudges": [
           {
             "label": "injury clusters",
@@ -75133,10 +75136,16 @@
           "homeWinProbability": 0.4064,
           "marketHomeMargin": -2.5,
           "marketHomeWinProbability": 0.4365
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.4056,
+          "marketHomeMargin": -2.5,
+          "marketHomeWinProbability": 0.4365
         }
       ],
       "home": "NE",
-      "homeWinProbability": 0.4064,
+      "homeWinProbability": 0.4056,
       "kickoff": "2027-01-04T01:20Z",
       "late": false,
       "marketHomeMargin": -2.5,
@@ -75205,18 +75214,23 @@
       "ratingBlendHomeMargin": -1.65,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4527,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873158": {
       "appVsMarket": {
-        "appPct": 25.8,
-        "gapPoints": 3.2,
+        "appPct": 25.9,
+        "gapPoints": 3.1,
         "leans": "KC",
-        "marketPct": 22.6,
-        "nudgeGapPoints": -1.8,
+        "marketPct": 22.8,
+        "nudgeGapPoints": -1.7,
         "nudges": [
+          {
+            "label": "practice and roster status",
+            "points": 0.1,
+            "toward": "LAC"
+          },
           {
             "label": "line movement",
             "points": -1.0,
@@ -75228,7 +75242,7 @@
             "toward": "KC"
           }
         ],
-        "priceGapPoints": -5.0,
+        "priceGapPoints": -4.8,
         "spreadOnlyPct": 27.6
       },
       "away": "KC",
@@ -75431,31 +75445,37 @@
           "homeWinProbability": 0.2579,
           "marketHomeMargin": -7.5,
           "marketHomeWinProbability": 0.2262
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.2587,
+          "marketHomeMargin": -7.5,
+          "marketHomeWinProbability": 0.2277
         }
       ],
       "home": "LAC",
-      "homeWinProbability": 0.2579,
+      "homeWinProbability": 0.2587,
       "kickoff": "2027-01-03T01:00Z",
       "late": false,
       "marketHomeMargin": -7.5,
-      "marketHomeWinProbability": 0.2262,
+      "marketHomeWinProbability": 0.2277,
       "odds": {
         "book": "DraftKings",
         "detail": "KC -7.5",
         "moneyline": {
-          "away": "-413",
+          "away": "-409",
           "awayOpen": "+105",
-          "home": "+325",
+          "home": "+322",
           "homeOpen": "-125"
         },
         "openingHomeMargin": 1.5,
         "spreadPrice": {
-          "away": "-106",
+          "away": "-103",
           "awayOpen": "-110",
-          "home": "-113",
+          "home": "-117",
           "homeOpen": "-110"
         },
-        "total": 44.5
+        "total": 43.5
       },
       "outsidePicks": {
         "cbs": {
@@ -75503,17 +75523,17 @@
       "ratingBlendHomeMargin": -7.93,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.2837,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873159": {
       "appVsMarket": {
-        "appPct": 38.7,
-        "gapPoints": 2.3,
+        "appPct": 38.8,
+        "gapPoints": 2.1,
         "leans": "LAR",
-        "marketPct": 36.4,
-        "nudgeGapPoints": -0.4,
+        "marketPct": 36.7,
+        "nudgeGapPoints": -0.3,
         "nudges": [
           {
             "label": "injury clusters",
@@ -75521,17 +75541,12 @@
             "toward": "TB"
           },
           {
-            "label": "practice and roster status",
-            "points": -0.2,
-            "toward": "LAR"
-          },
-          {
             "label": "rest and team form",
             "points": -0.3,
             "toward": "LAR"
           }
         ],
-        "priceGapPoints": -2.6,
+        "priceGapPoints": -2.4,
         "spreadOnlyPct": 39.1
       },
       "away": "LAR",
@@ -75758,21 +75773,27 @@
           "homeWinProbability": 0.387,
           "marketHomeMargin": -3.5,
           "marketHomeWinProbability": 0.3643
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.3881,
+          "marketHomeMargin": -3.5,
+          "marketHomeWinProbability": 0.3669
         }
       ],
       "home": "TB",
-      "homeWinProbability": 0.387,
+      "homeWinProbability": 0.3881,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": -3.5,
-      "marketHomeWinProbability": 0.3643,
+      "marketHomeWinProbability": 0.3669,
       "odds": {
         "book": "DraftKings",
         "detail": "LAR -3.5",
         "moneyline": {
-          "away": "-195",
+          "away": "-193",
           "awayOpen": "-185",
-          "home": "+164",
+          "home": "+162",
           "homeOpen": "+154"
         },
         "openingHomeMargin": -3.5,
@@ -75830,7 +75851,7 @@
       "ratingBlendHomeMargin": -3.23,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4078,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
@@ -76079,10 +76100,16 @@
           "homeWinProbability": 0.704,
           "marketHomeMargin": 6.5,
           "marketHomeWinProbability": 0.7285
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.7038,
+          "marketHomeMargin": 6.5,
+          "marketHomeWinProbability": 0.7285
         }
       ],
       "home": "JAX",
-      "homeWinProbability": 0.704,
+      "homeWinProbability": 0.7038,
       "kickoff": "2027-01-02T21:30Z",
       "late": false,
       "marketHomeMargin": 6.5,
@@ -76151,26 +76178,21 @@
       "ratingBlendHomeMargin": 7.45,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.7046,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873161": {
       "appVsMarket": {
-        "appPct": 4.2,
-        "gapPoints": -5.0,
+        "appPct": 4.9,
+        "gapPoints": -4.5,
         "leans": "BUF",
-        "marketPct": 9.2,
-        "nudgeGapPoints": -2.4,
+        "marketPct": 9.4,
+        "nudgeGapPoints": -1.7,
         "nudges": [
           {
-            "label": "injury clusters",
-            "points": -0.2,
-            "toward": "BUF"
-          },
-          {
             "label": "practice and roster status",
-            "points": -0.8,
+            "points": -0.3,
             "toward": "BUF"
           },
           {
@@ -76184,7 +76206,7 @@
             "toward": "BUF"
           }
         ],
-        "priceGapPoints": 2.6,
+        "priceGapPoints": 2.8,
         "spreadOnlyPct": 6.6
       },
       "away": "BUF",
@@ -76405,21 +76427,27 @@
           "homeWinProbability": 0.0425,
           "marketHomeMargin": -16.5,
           "marketHomeWinProbability": 0.0924
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.049,
+          "marketHomeMargin": -16.5,
+          "marketHomeWinProbability": 0.0942
         }
       ],
       "home": "MIA",
-      "homeWinProbability": 0.0425,
+      "homeWinProbability": 0.049,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": -16.5,
-      "marketHomeWinProbability": 0.0924,
+      "marketHomeWinProbability": 0.0942,
       "odds": {
         "book": "DraftKings",
         "detail": "BUF -16.5",
         "moneyline": {
-          "away": "-1700",
+          "away": "-1660",
           "awayOpen": "-355",
-          "home": "+940",
+          "home": "+920",
           "homeOpen": "+280"
         },
         "openingHomeMargin": -7.5,
@@ -76429,7 +76457,7 @@
           "home": "-114",
           "homeOpen": "-110"
         },
-        "total": 43.5
+        "total": 44.5
       },
       "outsidePicks": {
         "cbs": {
@@ -76477,17 +76505,17 @@
       "ratingBlendHomeMargin": -16.43,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.118,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873162": {
       "appVsMarket": {
-        "appPct": 70.9,
+        "appPct": 71.0,
         "gapPoints": -1.4,
         "leans": "CLE",
-        "marketPct": 72.3,
-        "nudgeGapPoints": 1.2,
+        "marketPct": 72.4,
+        "nudgeGapPoints": 1.3,
         "nudges": [
           {
             "label": "injury clusters",
@@ -76496,7 +76524,7 @@
           },
           {
             "label": "practice and roster status",
-            "points": -0.3,
+            "points": -0.2,
             "toward": "IND"
           },
           {
@@ -76510,7 +76538,7 @@
             "toward": "CLE"
           }
         ],
-        "priceGapPoints": 2.6,
+        "priceGapPoints": 2.7,
         "spreadOnlyPct": 69.7
       },
       "away": "IND",
@@ -76713,21 +76741,27 @@
           "homeWinProbability": 0.7087,
           "marketHomeMargin": 6.5,
           "marketHomeWinProbability": 0.7231
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.7095,
+          "marketHomeMargin": 6.5,
+          "marketHomeWinProbability": 0.7238
         }
       ],
       "home": "CLE",
-      "homeWinProbability": 0.7087,
+      "homeWinProbability": 0.7095,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": 6.5,
-      "marketHomeWinProbability": 0.7231,
+      "marketHomeWinProbability": 0.7238,
       "odds": {
         "book": "DraftKings",
         "detail": "CLE -6.5",
         "moneyline": {
-          "away": "+247",
+          "away": "+248",
           "awayOpen": "-122",
-          "home": "-304",
+          "home": "-305",
           "homeOpen": "+102"
         },
         "openingHomeMargin": -1.5,
@@ -76784,27 +76818,22 @@
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
       "ratingBlendHomeMargin": 6.81,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.6885,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "ratingHomeWinProbability": 0.6884,
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873163": {
       "appVsMarket": {
-        "appPct": 41.6,
-        "gapPoints": 5.2,
+        "appPct": 41.5,
+        "gapPoints": 5.0,
         "leans": "NYJ",
-        "marketPct": 36.4,
-        "nudgeGapPoints": 2.6,
+        "marketPct": 36.6,
+        "nudgeGapPoints": 2.5,
         "nudges": [
           {
-            "label": "injury clusters",
-            "points": 0.1,
-            "toward": "NYJ"
-          },
-          {
             "label": "practice and roster status",
-            "points": 0.1,
+            "points": 0.2,
             "toward": "NYJ"
           },
           {
@@ -76813,7 +76842,7 @@
             "toward": "NYJ"
           }
         ],
-        "priceGapPoints": -2.7,
+        "priceGapPoints": -2.5,
         "spreadOnlyPct": 39.1
       },
       "away": "MIN",
@@ -77022,21 +77051,27 @@
           "homeWinProbability": 0.4161,
           "marketHomeMargin": -3.5,
           "marketHomeWinProbability": 0.3639
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.4154,
+          "marketHomeMargin": -3.5,
+          "marketHomeWinProbability": 0.3656
         }
       ],
       "home": "NYJ",
-      "homeWinProbability": 0.4161,
+      "homeWinProbability": 0.4154,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": -3.5,
-      "marketHomeWinProbability": 0.3639,
+      "marketHomeWinProbability": 0.3656,
       "odds": {
         "book": "DraftKings",
         "detail": "MIN -3.5",
         "moneyline": {
-          "away": "-196",
+          "away": "-194",
           "awayOpen": "-185",
-          "home": "+164",
+          "home": "+163",
           "homeOpen": "+154"
         },
         "openingHomeMargin": -3.5,
@@ -77094,21 +77129,26 @@
       "ratingBlendHomeMargin": -2.1,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4398,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873164": {
       "appVsMarket": {
-        "appPct": 38.9,
-        "gapPoints": -6.6,
+        "appPct": 39.0,
+        "gapPoints": -6.3,
         "leans": "NO",
-        "marketPct": 45.5,
-        "nudgeGapPoints": -3.2,
+        "marketPct": 45.3,
+        "nudgeGapPoints": -3.1,
         "nudges": [
           {
+            "label": "injury clusters",
+            "points": -0.2,
+            "toward": "NO"
+          },
+          {
             "label": "practice and roster status",
-            "points": -0.4,
+            "points": -0.2,
             "toward": "NO"
           },
           {
@@ -77122,7 +77162,7 @@
             "toward": "NO"
           }
         ],
-        "priceGapPoints": 3.4,
+        "priceGapPoints": 3.2,
         "spreadOnlyPct": 42.1
       },
       "away": "NO",
@@ -77307,21 +77347,27 @@
           "homeWinProbability": 0.3894,
           "marketHomeMargin": -2.5,
           "marketHomeWinProbability": 0.4553
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.3904,
+          "marketHomeMargin": -2.5,
+          "marketHomeWinProbability": 0.4533
         }
       ],
       "home": "ATL",
-      "homeWinProbability": 0.3894,
+      "homeWinProbability": 0.3904,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": -2.5,
-      "marketHomeWinProbability": 0.4553,
+      "marketHomeWinProbability": 0.4533,
       "odds": {
         "book": "DraftKings",
         "detail": "NO -2.5",
         "moneyline": {
-          "away": "-131",
+          "away": "-132",
           "awayOpen": "+105",
-          "home": "+111",
+          "home": "+112",
           "homeOpen": "-125"
         },
         "openingHomeMargin": 1.5,
@@ -77379,26 +77425,26 @@
       "ratingBlendHomeMargin": -1.84,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4471,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873165": {
       "appVsMarket": {
         "appPct": 58.4,
-        "gapPoints": -1.0,
+        "gapPoints": -1.1,
         "leans": "NYG",
-        "marketPct": 59.4,
+        "marketPct": 59.5,
         "nudgeGapPoints": -1.0,
         "nudges": [
           {
             "label": "injury clusters",
-            "points": 0.1,
+            "points": 0.3,
             "toward": "DAL"
           },
           {
             "label": "practice and roster status",
-            "points": -0.3,
+            "points": -0.4,
             "toward": "NYG"
           },
           {
@@ -77412,7 +77458,7 @@
             "toward": "NYG"
           }
         ],
-        "priceGapPoints": 0.0,
+        "priceGapPoints": 0.1,
         "spreadOnlyPct": 59.4
       },
       "away": "NYG",
@@ -77609,21 +77655,27 @@
           "homeWinProbability": 0.5842,
           "marketHomeMargin": 3.0,
           "marketHomeWinProbability": 0.5874
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.5844,
+          "marketHomeMargin": 3.0,
+          "marketHomeWinProbability": 0.595
         }
       ],
       "home": "DAL",
-      "homeWinProbability": 0.5842,
+      "homeWinProbability": 0.5844,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": 3.0,
-      "marketHomeWinProbability": 0.5944,
+      "marketHomeWinProbability": 0.595,
       "odds": {
         "book": "DraftKings",
         "detail": "DAL -3",
         "moneyline": {
           "away": "+137",
           "awayOpen": "+180",
-          "home": "-162",
+          "home": "-163",
           "homeOpen": "-218"
         },
         "openingHomeMargin": 4.5,
@@ -77681,20 +77733,25 @@
       "ratingBlendHomeMargin": 4.0,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6135,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873166": {
       "appVsMarket": {
         "appPct": 41.8,
-        "gapPoints": -1.2,
+        "gapPoints": -1.3,
         "leans": "PIT",
-        "marketPct": 42.9,
+        "marketPct": 43.0,
         "nudgeGapPoints": -0.4,
         "nudges": [
           {
             "label": "injury clusters",
+            "points": -0.1,
+            "toward": "PIT"
+          },
+          {
+            "label": "practice and roster status",
             "points": -0.1,
             "toward": "PIT"
           },
@@ -77709,7 +77766,7 @@
             "toward": "PIT"
           }
         ],
-        "priceGapPoints": 0.8,
+        "priceGapPoints": 0.9,
         "spreadOnlyPct": 42.1
       },
       "away": "PIT",
@@ -77906,21 +77963,27 @@
           "homeWinProbability": 0.4178,
           "marketHomeMargin": -2.5,
           "marketHomeWinProbability": 0.4293
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.4176,
+          "marketHomeMargin": -2.5,
+          "marketHomeWinProbability": 0.4304
         }
       ],
       "home": "TEN",
-      "homeWinProbability": 0.4178,
+      "homeWinProbability": 0.4176,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": -2.5,
-      "marketHomeWinProbability": 0.4293,
+      "marketHomeWinProbability": 0.4304,
       "odds": {
         "book": "DraftKings",
         "detail": "PIT -2.5",
         "moneyline": {
           "away": "-146",
           "awayOpen": "-125",
-          "home": "+124",
+          "home": "+123",
           "homeOpen": "+105"
         },
         "openingHomeMargin": -1.5,
@@ -77978,17 +78041,17 @@
       "ratingBlendHomeMargin": -1.84,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4473,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873167": {
       "appVsMarket": {
         "appPct": 40.0,
-        "gapPoints": 3.0,
+        "gapPoints": 2.9,
         "leans": "CAR",
-        "marketPct": 37.0,
-        "nudgeGapPoints": 1.0,
+        "marketPct": 37.1,
+        "nudgeGapPoints": 0.9,
         "nudges": [
           {
             "label": "injury clusters",
@@ -78011,7 +78074,7 @@
             "toward": "CAR"
           }
         ],
-        "priceGapPoints": -2.1,
+        "priceGapPoints": -2.0,
         "spreadOnlyPct": 39.1
       },
       "away": "SEA",
@@ -78232,21 +78295,27 @@
           "homeWinProbability": 0.4002,
           "marketHomeMargin": -3.5,
           "marketHomeWinProbability": 0.3784
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.3997,
+          "marketHomeMargin": -3.5,
+          "marketHomeWinProbability": 0.3708
         }
       ],
       "home": "CAR",
-      "homeWinProbability": 0.4002,
+      "homeWinProbability": 0.3997,
       "kickoff": "2027-01-03T18:00Z",
       "late": false,
       "marketHomeMargin": -3.5,
-      "marketHomeWinProbability": 0.3699,
+      "marketHomeWinProbability": 0.3708,
       "odds": {
         "book": "DraftKings",
         "detail": "SEA -3.5",
         "moneyline": {
           "away": "-190",
           "awayOpen": "-245",
-          "home": "+160",
+          "home": "+159",
           "homeOpen": "+200"
         },
         "openingHomeMargin": -5.5,
@@ -78304,26 +78373,26 @@
       "ratingBlendHomeMargin": -2.39,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.4316,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873168": {
       "appVsMarket": {
-        "appPct": 30.7,
-        "gapPoints": -0.7,
+        "appPct": 33.8,
+        "gapPoints": 1.5,
         "leans": "LV",
-        "marketPct": 31.4,
-        "nudgeGapPoints": -2.4,
+        "marketPct": 32.2,
+        "nudgeGapPoints": -2.3,
         "nudges": [
           {
             "label": "practice and roster status",
-            "points": -0.4,
+            "points": -0.3,
             "toward": "LV"
           },
           {
             "label": "line movement",
-            "points": -0.5,
+            "points": -0.4,
             "toward": "LV"
           },
           {
@@ -78332,8 +78401,8 @@
             "toward": "LV"
           }
         ],
-        "priceGapPoints": -1.7,
-        "spreadOnlyPct": 33.1
+        "priceGapPoints": -3.8,
+        "spreadOnlyPct": 36.0
       },
       "away": "LV",
       "first": {
@@ -78529,28 +78598,34 @@
           "homeWinProbability": 0.3071,
           "marketHomeMargin": -5.5,
           "marketHomeWinProbability": 0.3139
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.3375,
+          "marketHomeMargin": -4.5,
+          "marketHomeWinProbability": 0.3225
         }
       ],
       "home": "ARI",
-      "homeWinProbability": 0.3071,
+      "homeWinProbability": 0.3375,
       "kickoff": "2027-01-03T21:05Z",
       "late": false,
-      "marketHomeMargin": -5.5,
-      "marketHomeWinProbability": 0.3139,
+      "marketHomeMargin": -4.5,
+      "marketHomeWinProbability": 0.3225,
       "odds": {
         "book": "DraftKings",
-        "detail": "LV -5.5",
+        "detail": "LV -4.5",
         "moneyline": {
-          "away": "-250",
+          "away": "-239",
           "awayOpen": "-125",
-          "home": "+206",
+          "home": "+198",
           "homeOpen": "+105"
         },
         "openingHomeMargin": -1.5,
         "spreadPrice": {
-          "away": "-105",
+          "away": "-114",
           "awayOpen": "-110",
-          "home": "-114",
+          "home": "-105",
           "homeOpen": "-110"
         },
         "total": 46.5
@@ -78598,20 +78673,20 @@
         }
       },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
-      "ratingBlendHomeMargin": -4.35,
+      "ratingBlendHomeMargin": -3.47,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.377,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "ratingHomeWinProbability": 0.4012,
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873169": {
       "appVsMarket": {
-        "appPct": 68.9,
-        "gapPoints": 0.8,
+        "appPct": 67.6,
+        "gapPoints": 0.0,
         "leans": "CHI",
-        "marketPct": 68.1,
-        "nudgeGapPoints": 0.6,
+        "marketPct": 67.6,
+        "nudgeGapPoints": 0.7,
         "nudges": [
           {
             "label": "injury clusters",
@@ -78620,12 +78695,12 @@
           },
           {
             "label": "practice and roster status",
-            "points": -0.5,
+            "points": -0.3,
             "toward": "DET"
           },
           {
             "label": "line movement",
-            "points": 0.6,
+            "points": 0.5,
             "toward": "CHI"
           },
           {
@@ -78634,8 +78709,8 @@
             "toward": "CHI"
           }
         ],
-        "priceGapPoints": -0.2,
-        "spreadOnlyPct": 68.3
+        "priceGapPoints": 0.7,
+        "spreadOnlyPct": 66.9
       },
       "away": "DET",
       "first": {
@@ -78849,28 +78924,34 @@
           "homeWinProbability": 0.6886,
           "marketHomeMargin": 6.0,
           "marketHomeWinProbability": 0.6808
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.6762,
+          "marketHomeMargin": 5.5,
+          "marketHomeWinProbability": 0.6762
         }
       ],
       "home": "CHI",
-      "homeWinProbability": 0.6886,
+      "homeWinProbability": 0.6762,
       "kickoff": "2027-01-03T21:25Z",
       "late": false,
-      "marketHomeMargin": 6.0,
-      "marketHomeWinProbability": 0.6808,
+      "marketHomeMargin": 5.5,
+      "marketHomeWinProbability": 0.6762,
       "odds": {
         "book": "DraftKings",
-        "detail": "CHI -6",
+        "detail": "CHI -5.5",
         "moneyline": {
-          "away": "+201",
+          "away": "+197",
           "awayOpen": "+105",
-          "home": "-243",
+          "home": "-237",
           "homeOpen": "-125"
         },
         "openingHomeMargin": 1.5,
         "spreadPrice": {
-          "away": "-111",
+          "away": "-105",
           "awayOpen": "-110",
-          "home": "-108",
+          "home": "-114",
           "homeOpen": "-110"
         },
         "total": 49.5
@@ -78918,29 +78999,24 @@
         }
       },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
-      "ratingBlendHomeMargin": 5.72,
+      "ratingBlendHomeMargin": 5.28,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.66,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "ratingHomeWinProbability": 0.6483,
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873170": {
       "appVsMarket": {
-        "appPct": 96.1,
-        "gapPoints": 5.3,
+        "appPct": 94.0,
+        "gapPoints": 4.4,
         "leans": "SF",
-        "marketPct": 90.8,
-        "nudgeGapPoints": 2.7,
+        "marketPct": 89.5,
+        "nudgeGapPoints": 1.8,
         "nudges": [
           {
-            "label": "injury clusters",
-            "points": 0.7,
-            "toward": "SF"
-          },
-          {
             "label": "practice and roster status",
-            "points": 0.7,
+            "points": 0.4,
             "toward": "SF"
           },
           {
@@ -78950,12 +79026,12 @@
           },
           {
             "label": "rest and team form",
-            "points": 0.3,
+            "points": 0.4,
             "toward": "SF"
           }
         ],
         "priceGapPoints": -2.6,
-        "spreadOnlyPct": 93.4
+        "spreadOnlyPct": 92.1
       },
       "away": "PHI",
       "first": {
@@ -79181,31 +79257,37 @@
           "homeWinProbability": 0.9611,
           "marketHomeMargin": 16.5,
           "marketHomeWinProbability": 0.9085
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.9395,
+          "marketHomeMargin": 15.5,
+          "marketHomeWinProbability": 0.8955
         }
       ],
       "home": "SF",
-      "homeWinProbability": 0.9611,
+      "homeWinProbability": 0.9395,
       "kickoff": "2027-01-03T21:25Z",
       "late": false,
-      "marketHomeMargin": 16.5,
-      "marketHomeWinProbability": 0.9085,
+      "marketHomeMargin": 15.5,
+      "marketHomeWinProbability": 0.8955,
       "odds": {
         "book": "DraftKings",
-        "detail": "SF -16.5",
+        "detail": "SF -15.5",
         "moneyline": {
-          "away": "+950",
+          "away": "+820",
           "awayOpen": "+105",
-          "home": "-1720",
+          "home": "-1360",
           "homeOpen": "-125"
         },
         "openingHomeMargin": 1.5,
         "spreadPrice": {
-          "away": "-106",
+          "away": "-107",
           "awayOpen": "-110",
-          "home": "-114",
+          "home": "-112",
           "homeOpen": "-110"
         },
-        "total": 41.5
+        "total": 38.5
       },
       "outsidePicks": {
         "cbs": {
@@ -79250,20 +79332,20 @@
         }
       },
       "probabilitySource": "Calibrated market line + rolling team state + rest + continuity confidence + preparation disruption + line movement",
-      "ratingBlendHomeMargin": 17.81,
+      "ratingBlendHomeMargin": 16.93,
       "ratingFlagged": false,
-      "ratingHomeWinProbability": 0.9006,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "ratingHomeWinProbability": 0.8891,
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
     "401873171": {
       "appVsMarket": {
-        "appPct": 61.4,
-        "gapPoints": 0.5,
+        "appPct": 61.5,
+        "gapPoints": 0.2,
         "leans": "GB",
-        "marketPct": 60.9,
-        "nudgeGapPoints": 0.4,
+        "marketPct": 61.3,
+        "nudgeGapPoints": 0.5,
         "nudges": [
           {
             "label": "injury clusters",
@@ -79272,7 +79354,7 @@
           },
           {
             "label": "practice and roster status",
-            "points": -0.5,
+            "points": -0.4,
             "toward": "HOU"
           },
           {
@@ -79286,7 +79368,7 @@
             "toward": "GB"
           }
         ],
-        "priceGapPoints": -0.0,
+        "priceGapPoints": 0.3,
         "spreadOnlyPct": 60.9
       },
       "away": "HOU",
@@ -79471,21 +79553,27 @@
           "homeWinProbability": 0.6138,
           "marketHomeMargin": 3.5,
           "marketHomeWinProbability": 0.6092
+        },
+        {
+          "at": "2027-01-01T02:42:27.132917Z",
+          "homeWinProbability": 0.6147,
+          "marketHomeMargin": 3.5,
+          "marketHomeWinProbability": 0.6126
         }
       ],
       "home": "GB",
-      "homeWinProbability": 0.6138,
+      "homeWinProbability": 0.6147,
       "kickoff": "2027-01-05T01:15Z",
       "late": false,
       "marketHomeMargin": 3.5,
-      "marketHomeWinProbability": 0.6092,
+      "marketHomeWinProbability": 0.6126,
       "odds": {
         "book": "DraftKings",
         "detail": "GB -3.5",
         "moneyline": {
-          "away": "+146",
+          "away": "+148",
           "awayOpen": "+114",
-          "home": "-173",
+          "home": "-176",
           "homeOpen": "-135"
         },
         "openingHomeMargin": 2.5,
@@ -79543,7 +79631,7 @@
       "ratingBlendHomeMargin": 4.42,
       "ratingFlagged": false,
       "ratingHomeWinProbability": 0.6252,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 17
     },
@@ -79735,7 +79823,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -79969,7 +80057,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -80173,7 +80261,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -80401,7 +80489,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -80629,7 +80717,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -80839,7 +80927,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -81061,7 +81149,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -81283,7 +81371,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -81517,7 +81605,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -81721,7 +81809,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -81949,7 +82037,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -82153,7 +82241,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -82381,7 +82469,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -82615,7 +82703,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -82825,7 +82913,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     },
@@ -83011,7 +83099,7 @@
       "ratingBlendHomeMargin": null,
       "ratingFlagged": false,
       "ratingHomeWinProbability": null,
-      "recordedAt": "2026-12-31T21:24:45.726101Z",
+      "recordedAt": "2027-01-01T02:42:27.132917Z",
       "travelApplied": null,
       "week": 18
     }
